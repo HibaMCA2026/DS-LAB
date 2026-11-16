@@ -1,16 +1,25 @@
-#include<stdio.h>
-float calculateSum(float num[]);
+#include <stdio.h>
+
 int main()
 {
-float result,num[]={23,4,55,22,6,3,40.5,18};
-result=calculateSum(num);
-printf("result=%2f",result);
-return 0;
+    int a[100], n, i, sum = 0;
+    float average;
+
+    printf("Enter the number of elements: ");
+    scanf("%d", &n);
+
+    printf("Enter array elements:\n");
+    for(i = 0; i < n; i++)
+    {
+        scanf("%d", &a[i]);
+        sum = sum + a[i];
+    }
+
+    average = (float)sum / n;
+
+    printf("Sum = %d\n", sum);
+    printf("Average = %.2f\n", average);
+
+    return 0;
 }
-float calculateSum(float num[])
-{float sum=0.0;
-for(int i=0;i<6;++i){
-sum=+num[i];
-}
-return sum;
-}
+
